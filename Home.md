@@ -2,6 +2,8 @@ Welcome to the Overcaster wiki!
 
 Here you will find detailed information for both developers and users.
 
+Our current development tasks and 
+
 **Developers:**
  - [ ] Getting Started Dev Guide
  - [ ] Project Structure
