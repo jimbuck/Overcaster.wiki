@@ -1,0 +1,16 @@
+Welcome to the Overcaster wiki!
+
+Here you will find detailed information for both developers and users.
+
+**Developers:**
+ - [ ] Getting Started Dev Guide
+ - [ ] Project Structure
+ - [ ] Goals and Scope
+ - [ ] Dev FAQ's
+
+
+**Users:**
+ - [ ] Installation Instructions
+ - [ ] Getting Started User Guide
+ - [ ] Advanced Editors
+ - [ ] User FAQ's
