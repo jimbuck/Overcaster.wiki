@@ -2,7 +2,7 @@ Welcome to the Overcaster wiki!
 
 Here you will find detailed information for both developers and users.
 
-Our current development status can be checked on [Waffle.io](http://waffle.io/jimmyboh/overcaster)!
+Our current development status can be found on [Trello](https://trello.com/b/l0isQvlP)!
 
 **Developers:**
  - [ ] Getting Started Dev Guide
