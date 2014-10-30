@@ -9,8 +9,8 @@ Behind the scenes it's really just a fully customizable and controllable web pag
 ## Goals of Overcaster
 
  - Create and manage web-based [[Components|Models.Component]] for using in a scene.
-  - Components are made of an [[Element|models.Element]] and an [[Editor|models.Editor]].
- - Create and manage [[Scenes|models.Scene]] composed of multiple components, which can be used across multiple sessions and edited at any time.
- - Broadcast scenes by creating a [[Session|models.Session]]
+  - Components are made of an [[Element|Models.Element]] and an [[Editor|Models.Editor]].
+ - Create and manage [[Scenes|Models.Scene]] composed of multiple components, which can be used across multiple sessions and edited at any time.
+ - Broadcast scenes by creating a [[Session|Models.Session]]
   - Sessions are composed of multiple scenes
   - Broadcasts can be saved, exported, and imported for easy transfer between users. 
