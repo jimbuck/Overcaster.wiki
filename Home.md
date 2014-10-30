@@ -4,7 +4,7 @@ Here you will find detailed information for both developers and users.
 
 Our current development status can be found on [Trello](https://trello.com/b/l0isQvlP)!
 
-** For Everyone:**
+**For Everyone:**
  - [[Goals and Scope]]
  - [[Glossary]]
 
