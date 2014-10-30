@@ -6,7 +6,7 @@ Our current development status can be found on [Trello](https://trello.com/b/l0i
 
 **Developers:**
  - [ ] Getting Started Dev Guide
- - [ ] Project Structure
+ - [ ] [Project Structure](Project Structure)
  - [ ] Goals and Scope
  - [ ] Dev FAQ's
 
