@@ -4,6 +4,6 @@
 
 ----
 
-**Q:** How do I get started working on this???
+**Q:** I have a cool idea for a feature, how can I share???
 
-**A:** Read here: [[Getting Started for Developers]]
+**A:** Create a new issue with the tag "Feature Request" here.
