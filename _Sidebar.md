@@ -1,6 +1,8 @@
 ### Models
-
- - [[Element]]
- - [[Editor]]
- - [[Scene]]
+ 
  - [[Session]]
+  - [[Scene]]
+   - [[Element]]
+    - [[Editor]]
+ 
+ 
