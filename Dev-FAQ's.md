@@ -6,4 +6,4 @@
 
 **Q:** I have a cool idea for a feature, how can I share???
 
-**A:** Create a [new issue](https://github.com/JimmyBoh/Overcaster/issues/new) tagged `request`.
+**A:** Create a [new issue](https://github.com/JimmyBoh/Overcaster/issues/new) with the label `request`.
