@@ -1,6 +1,6 @@
 ## About Scenes
 
-A scene is a rendered group of elements. Only one is rendered at a time, but may be re-used between any number of sessions.
+A scene is a rendered group of [[elements|Element]]. Only one is rendered at a time, but may be re-used between any number of [[sessions|Session]].
 
 ## Details
 
