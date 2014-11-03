@@ -10,13 +10,15 @@ Elements will contain an `element.json` file that includes author information, e
 
 ### Filesystem Format:
 
-    /Elements
-        /ScoreBoard
-            element.json
-            scoreboard.html
-            scoreboard.css
-            scoreboard.js
-            /editor
-                editor.html
-                editor.css
-                editor.js
+<pre>
+/Elements
+    /ScoreBoard
+        <b>element.json
+        scoreboard.html
+        scoreboard.css
+        scoreboard.js</b>
+        /editor
+            editor.html
+            editor.css
+            editor.js
+</pre>
