@@ -10,7 +10,7 @@ Behind the scenes it's really just a fully customizable and controllable web pag
 
  - Create and manage web-based components for using in a scene.
   - Components are made of an [[Element]] and an [[Editor]].
- - Create and manage [[Scenes]] composed of multiple elements, which can be used across multiple sessions and edited at any time.
+ - Create and manage [[Scenes|Scene]] composed of multiple elements, which can be used across multiple sessions and edited at any time.
  - Broadcast scenes by creating a [[Session]]
   - Sessions are composed of multiple scenes
   - Broadcasts can be saved, exported, and imported for easy transfer between users and computers. 
