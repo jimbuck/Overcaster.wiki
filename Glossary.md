@@ -1,5 +1,5 @@
 ### Models
 
- - [[Component|Models.Component]]
-  - [[Element|Models.Element]]
-  - [[Editor|Models.Editor]]
+ - Components
+  - [[Element|Element]]
+  - [[Editor|Editor]]
