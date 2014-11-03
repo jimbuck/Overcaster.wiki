@@ -7,4 +7,4 @@
 
 ### Terms
 
- - **Broadcast:** Similar to streaming, this is the act of broadcasting a scene during a session.
+**Broadcast:** Similar to streaming, this is the act of broadcasting a scene during a session.
