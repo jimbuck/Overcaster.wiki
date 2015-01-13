@@ -8,18 +8,20 @@ Scenes are only reference data. They consist of a simple JSON file with a list o
 
 ### JSON File Structure
 
-    {
-        "name": "Red vs Blue",
-        "elements": [
-            {
-                "name": "scroreboard",
-                "top": 10,
-                "left": 10
-            },
-            {
-                "name": "twitter-feed",
-                "top": 1060,
-                "left": 0
-            }
-        ]
-    }
+```json
+{
+    "name": "Red vs Blue",
+    "elements": [
+        {
+            "name": "scroreboard",
+            "top": 10,
+            "left": 10
+        },
+        {
+            "name": "twitter-feed",
+            "top": 1060,
+            "left": 0
+        }
+    ]
+}
+```
