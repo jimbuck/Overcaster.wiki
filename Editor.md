@@ -6,7 +6,7 @@ Created with HTML/CSS/JS, an editor typically contains buttons, textboxes, and o
 
 ## Details
 
-Editors are stored underneath the element they manage.  While they are not shared, editors may be copied from one element to another for easier re-use.
+Editors are stored underneath the element they manage.  While they are not shared, editors may be copied from one element to another for easy re-use.
 
 ### Filesystem Format:
 
