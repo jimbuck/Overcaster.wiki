@@ -1,6 +1,6 @@
 ## About Editors
 
-An editor is a special component that is used to manipulate [[Elements|Models.Element]] during a broadcast.
+An editor is a special component that is used to manipulate [[Elements|Element]] during a broadcast.
 
 Created with HTML/CSS/JS, an editor typically contains buttons, textboxes, and other various inputs that allow the director to modify the owner element.
 
