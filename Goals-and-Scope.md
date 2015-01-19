@@ -6,10 +6,10 @@ An example of this "layered UI" would be for any news/sports television program.
 
 Behind the scenes it's really just a fully customizable and controllable web page with a transparent background. When layered on top of other media you get a beautifully rendered UI that is easy to customize and animate.
 
-## Goals of Overcaster
+## Goals of Overcaster (v1.0)
 
- - Create and manage web-based components for using in a scene.
-  - Components are made of an [[Element]] and an [[Editor]].
+ - Create and manage web-based components for use in a scene.
+  - Components are made of an [[Element]] with an [[Editor]].
  - Create and manage [[Scenes|Scene]] composed of multiple elements, which can be used across multiple sessions and edited at any time.
  - Broadcast scenes by creating a [[Session]]
   - Sessions are composed of multiple scenes
